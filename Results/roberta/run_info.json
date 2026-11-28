@@ -1,0 +1,22 @@
+{
+  "model": "roberta-base",
+  "gpu_name": "Tesla T4",
+  "torch_version": "2.11.0+cu130",
+  "transformers_version": "5.22.0",
+  "seed": 42,
+  "best_lr": 5e-05,
+  "best_epoch": 3,
+  "total_train_time_sec": 4917.897102158,
+  "peak_gpu_mem_mb": 6479.822265625,
+  "n_params": 124647170,
+  "max_len": 256,
+  "batch_size": 32,
+  "epochs_run": 3,
+  "fp16": true,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "scheduler": "linear",
+  "grad_clip": 1.0,
+  "early_stopping_patience": 1
+}

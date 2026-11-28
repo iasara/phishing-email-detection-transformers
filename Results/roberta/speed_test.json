@@ -1,0 +1,8 @@
+{
+  "model": "roberta-base",
+  "gpu_name": "Tesla T4",
+  "steps_measured": 90,
+  "sec_per_step": 1.5025215635333324,
+  "est_tuning_min": 61.75363626121997,
+  "est_final_training_min_max": 154.1587124185199
+}

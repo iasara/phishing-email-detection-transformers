@@ -1,0 +1,23 @@
+{
+  "model": "roberta-base",
+  "gpu_name": "Tesla T4",
+  "fp16": true,
+  "max_len": 256,
+  "note": "model forward time only (tokenization excluded); emails from test.csv; first batches are warm-up and excluded",
+  "batch_1": {
+    "batch_size": 1,
+    "n_batches_timed": 200,
+    "ms_per_batch_mean": 12.119134569993548,
+    "ms_per_email_mean": 12.119134569993548,
+    "ms_per_email_median": 11.622082000030787,
+    "emails_per_sec": 82.51414275702133
+  },
+  "batch_32": {
+    "batch_size": 32,
+    "n_batches_timed": 30,
+    "ms_per_batch_mean": 99.8209255333677,
+    "ms_per_email_mean": 3.1194039229177406,
+    "ms_per_email_median": 3.1118067812485606,
+    "emails_per_sec": 320.5740662993871
+  }
+}
