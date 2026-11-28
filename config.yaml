@@ -1,0 +1,18 @@
+# Shared settings — do NOT change without telling the whole team
+seed: 42
+data:
+  dir: data/processed
+  text_col: text_combined
+  label_col: label
+  id_col: id
+  positive_class: 1          # spam/phishing
+  n_rows: {train: 65661, val: 8208, test: 8208, tune_subset: 13132, explain_sample: 200}
+models: [bert-base-uncased, distilbert-base-uncased, roberta-base]
+max_length: 256
+batch_size: 32
+learning_rates: [2.0e-5, 3.0e-5, 5.0e-5]
+tuning: {subset: tune_subset.csv, epochs: 2, select_by: val_f1}
+final_training: {max_epochs: 3, early_stopping_patience: 1, metric: val_f1, keep_best_checkpoint: true}
+optimizer: {name: AdamW, weight_decay: 0.01, warmup_ratio: 0.1, scheduler: linear, grad_clip: 1.0, dropout: 0.1, fp16: true}
+baseline: {model: TF-IDF + LinearSVC, C_grid: [0.1, 1, 10], select_by: val_f1}
+explain: {method: SHAP, sample: explain_sample.csv, deletion_k: [5, 10]}
