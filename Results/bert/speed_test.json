@@ -1,0 +1,8 @@
+{
+  "model": "bert-base-uncased",
+  "gpu_name": "Tesla T4",
+  "steps_measured": 90,
+  "sec_per_step": 0.3408933966333355,
+  "est_tuning_min": 14.010718601630089,
+  "est_final_training_min_max": 34.97566249458022
+}
