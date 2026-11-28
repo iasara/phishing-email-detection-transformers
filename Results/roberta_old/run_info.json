@@ -1,0 +1,7 @@
+{
+  "model_name": "roberta-base",
+  "num_parameters": 124647170,
+  "max_gpu_memory_mb": 6477.95458984375,
+  "best_learning_rate": 5e-05,
+  "best_val_f1": 0.9960298925735638
+}
