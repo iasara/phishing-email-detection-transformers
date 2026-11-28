@@ -1,0 +1,7 @@
+source_file,rows,columns,label1,label0
+CEAS_08.csv,39154,"sender, receiver, date, subject, body, label, urls",21842,17312
+Enron.csv,29767,"subject, body, label",13976,15791
+Ling.csv,2859,"subject, body, label",458,2401
+Nazario.csv,1565,"sender, receiver, date, subject, body, urls, label",1565,0
+Nigerian_Fraud.csv,3332,"sender, receiver, date, subject, body, urls, label",3332,0
+SpamAssasin.csv,5809,"sender, receiver, date, subject, body, label, urls",1718,4091

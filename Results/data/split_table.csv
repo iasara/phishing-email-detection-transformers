@@ -1,0 +1,4 @@
+Partition,Emails,Spam/Phishing (1),Legitimate (0)
+Train,65661,34275,31386
+Validation,8208,4285,3923
+Test,8208,4284,3924

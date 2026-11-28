@@ -1,0 +1,18 @@
+{
+  "n_records": 82486,
+  "n_label1_spam_phishing": 42891,
+  "n_label0_legitimate": 39595,
+  "words_mean": 160.63,
+  "words_median": 79.0,
+  "words_min": 0,
+  "words_max": 107710,
+  "words_mean_legit": 203.18,
+  "words_mean_spam_phishing": 121.34,
+  "missing_values": 0,
+  "blank_text": 1,
+  "duplicates_beyond_first": 408,
+  "texts_with_conflicting_labels": 0,
+  "n_after_cleaning": 82077,
+  "n_after_cleaning_label1": 42844,
+  "n_after_cleaning_label0": 39233
+}
