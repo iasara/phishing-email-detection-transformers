@@ -1,0 +1,11 @@
+{
+    "Model": "TF-IDF + Linear SVC",
+    "Best C": 10.0,
+    "Validation Accuracy": 0.9940302144249513,
+    "Validation F1": 0.9942830474857076,
+    "n_params": 100001,
+    "Training Time (seconds)": 3.203049421310425,
+    "Operating System": "Linux 6.6.159+",
+    "Processor": "x86_64",
+    "Python Version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]"
+}
