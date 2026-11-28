@@ -1,0 +1,15 @@
+{
+  "model": "distilbert-base-uncased",
+  "split": "train",
+  "n_emails": 65661,
+  "mean": 332.52534990329116,
+  "p50": 130.0,
+  "p90": 645.0,
+  "p95": 910.0,
+  "p99": 2066.4000000000087,
+  "max": 2597757,
+  "max_len": 256,
+  "n_truncated": 18763,
+  "pct_truncated": 28.57556235817304,
+  "pct_fully_covered": 71.42443764182696
+}

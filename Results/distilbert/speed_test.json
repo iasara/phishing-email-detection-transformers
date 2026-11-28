@@ -1,0 +1,8 @@
+{
+  "model": "distilbert-base-uncased",
+  "gpu_name": "Tesla T4",
+  "steps_measured": 90,
+  "sec_per_step": 0.17325657137777803,
+  "est_tuning_min": 7.120845083626677,
+  "est_final_training_min_max": 17.776124223360025
+}
