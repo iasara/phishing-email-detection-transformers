@@ -1,0 +1,101 @@
+Model,Source,token,Importance,Occurrences,Emails
+BERT,Mean absolute SHAP,megan,0.4896149349792722,1.0,1.0
+BERT,Mean absolute SHAP,linguists,0.4831848826046325,1.0,1.0
+BERT,Mean absolute SHAP,nwehxuqegooglemailcom,0.4725345336709381,1.0,1.0
+BERT,Mean absolute SHAP,alexander,0.3878504120202706,1.0,1.0
+BERT,Mean absolute SHAP,berkeley,0.3618699292676837,1.0,1.0
+BERT,Mean absolute SHAP,httptwittercomdirect_messagescreatespamexperts,0.3112550047171964,1.0,1.0
+BERT,Mean absolute SHAP,zmdzmeebecostcom,0.3084615157396957,1.0,1.0
+BERT,Mean absolute SHAP,yivtvocbegespedqkzgccvdtgmjwmjysksbjdcdhljdlgilidltbsbvmmlzyenbt,0.3025231197680114,1.0,1.0
+BERT,Mean absolute SHAP,2017,0.2882042871005978,1.0,1.0
+BERT,Mean absolute SHAP,blonde,0.2674947565610637,1.0,1.0
+BERT,Mean absolute SHAP,azyglyglacnetreatmentcom,0.2387841334912082,1.0,1.0
+BERT,Mean absolute SHAP,linguistisches,0.2252167493022057,1.0,1.0
+BERT,Mean absolute SHAP,2004,0.22275015627100989,2.0,2.0
+BERT,Mean absolute SHAP,adding,0.2163856869592564,1.0,1.0
+BERT,Mean absolute SHAP,httpplacefallcom,0.2113518484184169,1.0,1.0
+BERT,Mean absolute SHAP,hater,0.2079245567374528,1.0,1.0
+BERT,Mean absolute SHAP,ecostcom,0.2065582021104237,1.0,1.0
+BERT,Mean absolute SHAP,revised,0.2041574425584258,2.0,1.0
+BERT,Mean absolute SHAP,dtt,0.2004516301036574,1.0,1.0
+BERT,Mean absolute SHAP,dec,0.1995974210422857,2.0,2.0
+DistilBERT,Mean absolute SHAP,nwehxuqegooglemailcom,0.4957003694338482,1.0,1.0
+DistilBERT,Mean absolute SHAP,linguists,0.4775160055398828,1.0,1.0
+DistilBERT,Mean absolute SHAP,dtt,0.4389562973905185,1.0,1.0
+DistilBERT,Mean absolute SHAP,megan,0.4344409346044813,1.0,1.0
+DistilBERT,Mean absolute SHAP,ierant,0.4296078687625737,1.0,1.0
+DistilBERT,Mean absolute SHAP,2004,0.38208093647404695,2.0,2.0
+DistilBERT,Mean absolute SHAP,zmdzmeebecostcom,0.3108075485643411,1.0,1.0
+DistilBERT,Mean absolute SHAP,antoinette,0.3073519057641078,1.0,1.0
+DistilBERT,Mean absolute SHAP,forteanaunsubscribeegroupscom,0.2908106406792399,2.0,2.0
+DistilBERT,Mean absolute SHAP,switch,0.2731871609192922,1.0,1.0
+DistilBERT,Mean absolute SHAP,rssfeedsspamassassintaintorg,0.2639296317988737,2.0,2.0
+DistilBERT,Mean absolute SHAP,daylight,0.254988397937268,1.0,1.0
+DistilBERT,Mean absolute SHAP,rsedcatlanticgsermiteduau,0.250862124266149,1.0,1.0
+DistilBERT,Mean absolute SHAP,cvsrootspamassassinspamassassinmasses,0.2480383609219529,1.0,1.0
+DistilBERT,Mean absolute SHAP,linguistisches,0.2285110659479983,1.0,1.0
+DistilBERT,Mean absolute SHAP,billion,0.2234248104105063,1.0,1.0
+DistilBERT,Mean absolute SHAP,httptwittercomaccountnotifications,0.2215620511888119,1.0,1.0
+DistilBERT,Mean absolute SHAP,barrington,0.2195126311853528,1.0,1.0
+DistilBERT,Mean absolute SHAP,ltd,0.211950615979731,1.0,1.0
+DistilBERT,Mean absolute SHAP,2017,0.2104392584406014,1.0,1.0
+RoBERTa,Mean absolute SHAP,nwehxuqegooglemailcom,0.4538657677364881,1.0,1.0
+RoBERTa,Mean absolute SHAP,httpwwwwebheadsweeklycombabesshavedkarstenbabeshtml,0.3751650673293625,1.0,1.0
+RoBERTa,Mean absolute SHAP,dwyourowncalendarmyourowncalendarcom,0.3176199744465293,1.0,1.0
+RoBERTa,Mean absolute SHAP,megan,0.3153316607040324,1.0,1.0
+RoBERTa,Mean absolute SHAP,kathy,0.3088798564131139,1.0,1.0
+RoBERTa,Mean absolute SHAP,managerbicjamnagarvxpressin,0.3083516102624344,1.0,1.0
+RoBERTa,Mean absolute SHAP,newscientist,0.2831478755855414,1.0,1.0
+RoBERTa,Mean absolute SHAP,caleb,0.2678481845157421,1.0,1.0
+RoBERTa,Mean absolute SHAP,linguistisches,0.2654926178378218,1.0,1.0
+RoBERTa,Mean absolute SHAP,2004,0.25574007556752315,2.0,2.0
+RoBERTa,Mean absolute SHAP,hotsheet,0.2543067775141026,1.0,1.0
+RoBERTa,Mean absolute SHAP,linguists,0.2499474739624929,1.0,1.0
+RoBERTa,Mean absolute SHAP,httptwittercomdirect_messagescreatespamexperts,0.2492290287350158,1.0,1.0
+RoBERTa,Mean absolute SHAP,rssfeedsspamassassintaintorg,0.24841264686195075,2.0,2.0
+RoBERTa,Mean absolute SHAP,twitter,0.2438265986469332,1.0,1.0
+RoBERTa,Mean absolute SHAP,kena,0.241194219328463,1.0,1.0
+RoBERTa,Mean absolute SHAP,httptwittercomaccountnotifications,0.219534312580464,1.0,1.0
+RoBERTa,Mean absolute SHAP,015500,0.2172179154295008,1.0,1.0
+RoBERTa,Mean absolute SHAP,httpclickecostemailcomjufe6916767461057c7015lsfdfc15707661047f701d727dmfefc1771766301lfec915767660017esfe5d16747d670c757515jbffcf14t,0.2103119243861329,1.0,1.0
+RoBERTa,Mean absolute SHAP,wedlock,0.2045698325673584,1.0,1.0
+Baseline,"SVM coefficient, class 1",2004,3.777848898309829,,
+Baseline,"SVM coefficient, class 1",josemonkeyorg,3.1100297874521066,,
+Baseline,"SVM coefficient, class 1",2017,2.710633072774972,,
+Baseline,"SVM coefficient, class 1",http,2.659540693838052,,
+Baseline,"SVM coefficient, class 1",2016,2.6247931195952816,,
+Baseline,"SVM coefficient, class 1",remove,2.485305788482938,,
+Baseline,"SVM coefficient, class 1",2018,2.3246818932113595,,
+Baseline,"SVM coefficient, class 1",2005,2.324227325884893,,
+Baseline,"SVM coefficient, class 1",2019,2.27457101722256,,
+Baseline,"SVM coefficient, class 1",20 jul,2.138292192753026,,
+Baseline,"SVM coefficient, class 1",0300,2.121600119589793,,
+Baseline,"SVM coefficient, class 1",mobile,2.045496558646669,,
+Baseline,"SVM coefficient, class 1",2022,1.956537624489372,,
+Baseline,"SVM coefficient, class 1",meds,1.955087334449527,,
+Baseline,"SVM coefficient, class 1",click,1.9286127115339144,,
+Baseline,"SVM coefficient, class 1",love,1.926110900637759,,
+Baseline,"SVM coefficient, class 1",life,1.9057135177269189,,
+Baseline,"SVM coefficient, class 1",vicodin,1.837076571026802,,
+Baseline,"SVM coefficient, class 1",2003,1.774202977228508,,
+Baseline,"SVM coefficient, class 1",contenttransferencoding base64,1.7564562041418674,,
+Baseline,"SVM coefficient, class 0",enron,-5.677423995541915,,
+Baseline,"SVM coefficient, class 0",wrote,-4.663865983962896,,
+Baseline,"SVM coefficient, class 0",vince,-4.108067041088628,,
+Baseline,"SVM coefficient, class 0",thanks,-3.6411243257874415,,
+Baseline,"SVM coefficient, class 0",uai,-3.382088040831739,,
+Baseline,"SVM coefficient, class 0",louise,-3.3402168398024514,,
+Baseline,"SVM coefficient, class 0",opensuse,-3.1012108739279034,,
+Baseline,"SVM coefficient, class 0",daren,-2.8845462438547744,,
+Baseline,"SVM coefficient, class 0",university,-2.8787023442390534,,
+Baseline,"SVM coefficient, class 0",713,-2.802193453555344,,
+Baseline,"SVM coefficient, class 0",ierant,-2.8010289749594484,,
+Baseline,"SVM coefficient, class 0",1300,-2.779612009038714,,
+Baseline,"SVM coefficient, class 0",fork,-2.6406929197546543,,
+Baseline,"SVM coefficient, class 0",calendar,-2.5622498973254,,
+Baseline,"SVM coefficient, class 0",edu,-2.482802373846951,,
+Baseline,"SVM coefficient, class 0",pm,-2.3764666786825104,,
+Baseline,"SVM coefficient, class 0",tony,-2.332385745438436,,
+Baseline,"SVM coefficient, class 0",february,-2.2475269087052,,
+Baseline,"SVM coefficient, class 0",site http,-2.206353308469222,,
+Baseline,"SVM coefficient, class 0",marko,-2.186311435038085,,

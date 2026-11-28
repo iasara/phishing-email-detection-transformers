@@ -1,0 +1,7 @@
+Model A,Model B,Shared terms,Unique terms,Jaccard,Shared term list
+BERT,DistilBERT,8,32,0.25,"2004, 2017, dtt, linguistisches, linguists, megan, nwehxuqegooglemailcom, zmdzmeebecostcom"
+BERT,RoBERTa,6,34,0.17647058823529413,"2004, httptwittercomdirect_messagescreatespamexperts, linguistisches, linguists, megan, nwehxuqegooglemailcom"
+BERT,Baseline (class 1),2,38,0.05263157894736842,"2004, 2017"
+DistilBERT,RoBERTa,7,33,0.21212121212121213,"2004, httptwittercomaccountnotifications, linguistisches, linguists, megan, nwehxuqegooglemailcom, rssfeedsspamassassintaintorg"
+DistilBERT,Baseline (class 1),2,38,0.05263157894736842,"2004, 2017"
+RoBERTa,Baseline (class 1),1,39,0.02564102564102564,2004
